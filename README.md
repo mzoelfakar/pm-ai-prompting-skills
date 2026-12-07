@@ -20,16 +20,16 @@ Install the skills once, then mention your product in chat. The assistant follow
 
 | Skill                                             | What it does                                                                                                                                                      |
 | ------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `competitive-analysis-opportunity-identification` | Competitive analysis, feature comparison, SWOT, Porter's Five Forces and ranked opportunities, with an executive summary, SMART recommendations and partnerships. |
-| `feature-prioritization`                          | Ranks a backlog on a Value vs. Effort matrix and justifies each call by business value, customer needs and technical feasibility.                                 |
-| `market-research-dataset-analysis`                | Analyzes a feedback or survey dataset: top concerns and praises, segment averages, segment hot spots, correlations, insights and chart-ready data.                |
-| `product-development-process-outline`             | Six-stage development process outline (idea to maintenance) with activities, considerations and Microsoft tools for each stage.                                   |
-| `product-requirements`                            | Turns product context into user needs, testable functional requirements, measurable non-functional requirements and assumptions.                                  |
-| `product-roadmap`                                 | Per-stage challenges, mitigations, milestones, activities and considerations on a 12-month timeline.                                                              |
-| `product-strategy`                                | Checks whether the value proposition supports the business goals, using the Product Strategy template, market research and a short data-driven summary.           |
-| `release-scope-plan`                              | Five-section release scope plan covering milestones, stakeholders, security and compliance, and integration points.                                               |
-| `usability-heuristics-analysis`                   | Converts a Nielsen 10-heuristic evaluation into an Action items table and three product recommendations (or runs the evaluation first).                           |
-| `enterprise-buyer-persona-development`            | Analyzes buyer data and builds the top 3 buyer personas in the Buyer persona template layout, with user stories.                                                  |
+| **competitive-analysis-opportunity-identification** | Competitive analysis, feature comparison, SWOT, Porter's Five Forces and ranked opportunities, with an executive summary, SMART recommendations and partnerships. |
+| **feature-prioritization**                          | Ranks a backlog on a Value vs. Effort matrix and justifies each call by business value, customer needs and technical feasibility.                                 |
+| **market-research-dataset-analysis**                | Analyzes a feedback or survey dataset: top concerns and praises, segment averages, segment hot spots, correlations, insights and chart-ready data.                |
+| **product-development-process-outline**             | Six-stage development process outline (idea to maintenance) with activities, considerations and Microsoft tools for each stage.                                   |
+| **product-requirements**                            | Turns product context into user needs, testable functional requirements, measurable non-functional requirements and assumptions.                                  |
+| **product-roadmap**                                 | Per-stage challenges, mitigations, milestones, activities and considerations on a 12-month timeline.                                                              |
+| **product-strategy**                                | Checks whether the value proposition supports the business goals, using the Product Strategy template, market research and a short data-driven summary.           |
+| **release-scope-plan**                              | Five-section release scope plan covering milestones, stakeholders, security and compliance, and integration points.                                               |
+| **usability-heuristics-analysis**                   | Converts a Nielsen 10-heuristic evaluation into an Action items table and three product recommendations (or runs the evaluation first).                           |
+| **enterprise-buyer-persona-development**            | Analyzes buyer data and builds the top 3 buyer personas in the Buyer persona template layout, with user stories.                                                  |
 
 ## Installation
 
