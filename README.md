@@ -22,7 +22,7 @@ Via ChatGPT:
 
 <p align="right"><b><a href="example/competitive-analysis-industrial-procurement-app-egypt.pdf">Full report</a></b></p>
 
-[![Example](example/preview.png)](example/competitive-analysis-industrial-procurement-app-egypt.pdf)
+<a href="example/competitive-analysis-industrial-procurement-app-egypt.pdf"><img src="example/preview.png" alt="Example" width="100%"></a>
 
 ## Skills
 
