@@ -18,7 +18,9 @@ Install the skills once, then mention your product in chat. The assistant follow
 
 ## Example
 
-Via ChatGPT ([full report](example/competitive-analysis-industrial-procurement-app-egypt.pdf)):
+Via ChatGPT:
+
+<p align="right"><b><a href="example/competitive-analysis-industrial-procurement-app-egypt.pdf">Full report</a></b></p>
 
 [![Example](example/preview.png)](example/competitive-analysis-industrial-procurement-app-egypt.pdf)
 
