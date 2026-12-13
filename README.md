@@ -4,7 +4,7 @@
 
 **10 ready-to-use skills for common product management tasks based on established frameworks.**
 
-Install the skills once, then mention your product in chat. The assistant follows the instructions and produces a **structured output (tables, charts and sections).**
+Install the skills once, then mention your product in chat. The assistant follows the instructions and produces a **structured output (sections, tables and charts).**
 
 * **Automatic trigger:** just ask for the task, for example "run a competitive analysis for my app".
 
