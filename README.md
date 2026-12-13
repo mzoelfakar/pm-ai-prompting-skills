@@ -2,7 +2,7 @@
 
 ## Overview
 
-**10 ready-to-use skills for common product management tasks gathered from some frameworks shared within the [Microsoft AI Product Manager Certificate](https://www.coursera.org/professional-certificates/microsoft-ai-product-manager) training.**
+**10 ready-to-use skills for common product management tasks based on established frameworks.**
 
 Install the skills once, then mention your product in chat. The assistant follows the instructions and produces a **structured output (tables, charts and sections).**
 
@@ -81,8 +81,6 @@ For Claude Code, Antigravity, Codex, Cursor, Gemini CLI and similar tools. Needs
 
 This does not touch your Claude or ChatGPT web accounts. Use Option 1 for those.
 
-## Credits
+## License
 
-Gathered by [Mohamed Zoelfakar](https://www.linkedin.com/in/mzoelfakar/), from some frameworks shared within the [Microsoft AI Product Manager Certificate](https://www.coursera.org/professional-certificates/microsoft-ai-product-manager) training.
-
-Unofficial collection, not affiliated with or endorsed by Microsoft or Coursera.
+[Apache 2.0](LICENSE) © 2026 [Mohamed Zoelfakar Zoghaib](https://www.linkedin.com/in/mzoelfakar), Certified Microsoft AI Product Manager
